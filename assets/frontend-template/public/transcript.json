@@ -1,0 +1,8 @@
+{
+  "videoId": "__VIDEO_ID__",
+  "source": "__SOURCE__",
+  "title": "__VIDEO_TITLE__",
+  "range": { "start": __START_SECONDS__, "end": __END_SECONDS__ },
+  "provenance": "Replace with the verified caption source and retrieval date",
+  "segments": []
+}

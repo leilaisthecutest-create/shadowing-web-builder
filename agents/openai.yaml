@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shadowing Web Builder"
+  short_description: "Build authentic video-based English shadowing practice websites"
+  default_prompt: "Use $shadowing-web-builder to apply the locked Shadowing Lab template to a YouTube video segment without redesigning the page."
